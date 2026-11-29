@@ -9,7 +9,7 @@ Our goal is to connect donors, nonprofit organizations, community initiatives, a
 ## What We're Building
 
 - **Discover Causes:** Explore charitable organizations, nonprofits, and humanitarian initiatives.
-- **Fundraising:** Create fundraising campaigns with unique donation links and QR codes.
+- **Fundraising:** Make fundraising campaigns simple and easy with unique donation links and QR codes.
 - **Healthcare & Medical Aid:** Discover medical assistance programs, healthcare resources, and medical fundraising opportunities.
 - **Community Support:** Help individuals find essential resources, including food assistance, financial aid, and educational support.
 - **Give Goods:** Connect physical donations with organizations and communities that need them.
